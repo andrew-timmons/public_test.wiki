@@ -1,0 +1,1 @@
+This is a useless page, way less exciting than the home page.
